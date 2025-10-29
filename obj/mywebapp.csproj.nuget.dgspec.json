@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\users\\jpan\\onedrive - insight\\mywebapp\\mywebapp.csproj": {}
+    "C:\\Users\\jpan\\OneDrive - Insight\\MyWebApp\\mywebapp.csproj": {}
   },
   "projects": {
-    "C:\\users\\jpan\\onedrive - insight\\mywebapp\\mywebapp.csproj": {
+    "C:\\Users\\jpan\\OneDrive - Insight\\MyWebApp\\mywebapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\users\\jpan\\onedrive - insight\\mywebapp\\mywebapp.csproj",
+        "projectUniqueName": "C:\\Users\\jpan\\OneDrive - Insight\\MyWebApp\\mywebapp.csproj",
         "projectName": "mywebapp",
-        "projectPath": "C:\\users\\jpan\\onedrive - insight\\mywebapp\\mywebapp.csproj",
+        "projectPath": "C:\\Users\\jpan\\OneDrive - Insight\\MyWebApp\\mywebapp.csproj",
         "packagesPath": "C:\\Users\\jpan\\.nuget\\packages\\",
-        "outputPath": "C:\\users\\jpan\\onedrive - insight\\mywebapp\\obj\\",
+        "outputPath": "C:\\Users\\jpan\\OneDrive - Insight\\MyWebApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\jpan\\AppData\\Roaming\\NuGet\\NuGet.Config"

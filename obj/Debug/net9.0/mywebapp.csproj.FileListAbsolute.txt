@@ -94,3 +94,4 @@ C:\users\jpan\onedrive - insight\mywebapp\obj\Debug\net9.0\refint\mywebapp.dll
 C:\users\jpan\onedrive - insight\mywebapp\obj\Debug\net9.0\mywebapp.pdb
 C:\users\jpan\onedrive - insight\mywebapp\obj\Debug\net9.0\mywebapp.genruntimeconfig.cache
 C:\users\jpan\onedrive - insight\mywebapp\obj\Debug\net9.0\ref\mywebapp.dll
+C:\Users\jpan\OneDrive - Insight\MyWebApp\obj\Debug\net9.0\mywebapp.sourcelink.json
